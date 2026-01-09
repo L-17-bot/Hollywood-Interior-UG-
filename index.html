@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hollywood Interior UG - Uganda's premier interior & exterior painting specialists. Transforming homes & offices with professional, elegant finishes.">
+    <title>Hollywood Interior UG | Premium Painting Services in Uganda</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2C5282', // Deep Blue
+                        secondary: '#D4AF37', // Soft Gold
+                        cream: '#FFF8F0',
+                        charcoal: '#2D3748',
+                        warmwhite: '#FAFAF9',
+                        accentgray: '#E2E8F0'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(30px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-warmwhite font-sans text-charcoal">
+    <custom-navigation></custom-navigation>
+    <script src="navigation.js"></script>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+              <div class="absolute inset-0 bg-gradient-to-r from-charcoal/70 via-primary/50 to-secondary/30"></div>
+              <img src="" 
+                  alt="Beautifully painted modern interior" 
+                  class="w-full h-full object-cover object-center animate-fade-in hero-img"
+                  loading="eager">
+        </div>
+        
+        <div class="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 animate-slide-up">
+            <div class="max-w-3xl text-white">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold mb-6 leading-tight">
+                    Transforming Homes with Professional <span class="text-secondary">Interior & Exterior</span> Painting
+                </h1>
+                <p class="text-xl sm:text-2xl mb-10 text-accentgray max-w-2xl">
+                    Elegant, clean, and luxurious finishes that turn your space into a masterpiece. Professional painting services across Uganda.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-secondary hover:bg-yellow-600 text-charcoal font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-2xl shadow-lg flex items-center justify-center gap-2 group w-full sm:w-auto">
+                        <i data-feather="message-square" class="group-hover:rotate-12 transition-transform"></i>
+                        Get a Free Quote
+                    </a>
+                    <a href="tel:+256708192360" class="bg-transparent border-2 border-white hover:bg-white/20 text-white font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-2 group w-full sm:w-auto">
+                        <i data-feather="phone" class="group-hover:rotate-12 transition-transform"></i>
+                        Call Us Today
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i data-feather="chevron-down" class="text-white w-8 h-8"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-cream">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <div class="relative group">
+                        <div class="absolute -inset-2 bg-gradient-to-r from-primary to-secondary rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-500"></div>
+                            <img src="" 
+                                alt="Professional painting team at work" 
+                                class="relative rounded-xl shadow-2xl w-full h-auto transform group-hover:scale-[1.02] transition duration-500">
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <span class="inline-block px-4 py-2 bg-secondary/20 text-secondary font-semibold rounded-full mb-4">About Us</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-6">Hollywood Interior UG</h2>
+                    <p class="text-lg mb-6 leading-relaxed">
+                        We are Uganda's premier painting specialists, dedicated to transforming homes and commercial spaces into elegant masterpieces. With years of experience and an unwavering commitment to quality, we bring luxury and professionalism to every brushstroke.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="check-circle" class="text-secondary w-6 h-6"></i>
+                            </div>
+                            <p class="text-gray-700">Professional workmanship with meticulous attention to detail</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="check-circle" class="text-secondary w-6 h-6"></i>
+                            </div>
+                            <p class="text-gray-700">Premium quality paints and environmentally friendly materials</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="check-circle" class="text-secondary w-6 h-6"></i>
+                            </div>
+                            <p class="text-gray-700">Clean, neat finishing that exceeds expectations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="inline-block px-4 py-2 bg-primary/10 text-primary font-semibold rounded-full mb-4">Our Services</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-6">Professional Painting Solutions</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Comprehensive painting services for every space, from cozy homes to expansive commercial buildings.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="service-card group">
+                    <div class="service-icon">
+                        <i data-feather="home" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 group-hover:text-primary transition-colors">Interior House Painting</h3>
+                    <p class="text-gray-600">Transform your living spaces with our expert interior painting, creating warm and inviting atmospheres.</p>
+                </div>
+                
+                <div class="service-card group">
+                    <div class="service-icon">
+                        <i data-feather="cloud" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 group-hover:text-primary transition-colors">Exterior Painting</h3>
+                    <p class="text-gray-600">Protect and beautify your property's exterior with durable, weather-resistant paint solutions.</p>
+                </div>
+                
+                <div class="service-card group">
+                    <div class="service-icon">
+                        <i data-feather="pen-tool" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 group-hover:text-primary transition-colors">Wall Finishing</h3>
+                    <p class="text-gray-600">Specialized decorative finishes, textures, and effects that add character to your walls.</p>
+                </div>
+                
+                <div class="service-card group">
+                    <div class="service-icon">
+                        <i data-feather="briefcase" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 group-hover:text-primary transition-colors">Commercial Beautification</h3>
+                    <p class="text-gray-600">Professional painting for offices, retail spaces, and commercial buildings that impress clients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-gradient-to-br from-cream to-accentgray">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-6">Why Choose Hollywood Interior UG</h2>
+                    <p class="text-xl text-gray-600">Building trust through exceptional service and results</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                            <i data-feather="award" class="text-primary w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Skilled & Experienced Artisans</h3>
+                        <p class="text-gray-600">Our team consists of trained professionals with years of experience in delivering flawless finishes.</p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+                            <i data-feather="clock" class="text-secondary w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Timely Completion</h3>
+                        <p class="text-gray-600">We respect your time and ensure projects are completed within agreed timelines without compromising quality.</p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                            <i data-feather="dollar-sign" class="text-primary w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Fair & Transparent Pricing</h3>
+                        <p class="text-gray-600">No hidden costs. We provide detailed quotes and deliver exceptional value for your investment.</p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+                            <i data-feather="thumbs-up" class="text-secondary w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Satisfaction Guaranteed</h3>
+                        <p class="text-gray-600">Your happiness is our priority. We work until you're completely satisfied with every detail.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="inline-block px-4 py-2 bg-primary/10 text-primary font-semibold rounded-full mb-4">Our Portfolio</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-6">Transformation Gallery</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">See how we've transformed spaces across Uganda with our expert painting services.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item">
+                    <img src="" alt="Living room transformation" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Interior</span>
+                        <p class="gallery-text">Modern Living Room Makeover</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="" alt="House exterior painting" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Exterior</span>
+                        <p class="gallery-text">Complete House Exterior Refresh</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="" alt="Office painting" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Commercial</span>
+                        <p class="gallery-text">Corporate Office Beautification</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="" alt="Bedroom painting" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Interior</span>
+                        <p class="gallery-text">Serene Bedroom Transformation</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="" alt="Commercial building" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Commercial</span>
+                        <p class="gallery-text">Retail Space Enhancement</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="" alt="Kitchen painting" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Interior</span>
+                        <p class="gallery-text">Kitchen Area Revitalization</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-cream">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="inline-block px-4 py-2 bg-secondary/20 text-secondary font-semibold rounded-full mb-4">Client Stories</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-6">What Our Clients Say</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                    </div>
+                    <p class="testimonial-text">"Hollywood Interior UG transformed our home completely. The finishing was so clean and beautiful, it feels like a new house!"</p>
+                    <div class="testimonial-author">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                            <i data-feather="user" class="text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Sarah K.</h4>
+                            <p class="text-sm text-gray-500">Kampala Homeowner</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                    </div>
+                    <p class="testimonial-text">"Professional, punctual, and perfect results. Our office looks more professional than ever. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                            <i data-feather="briefcase" class="text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">David M.</h4>
+                            <p class="text-sm text-gray-500">Business Owner, Entebbe</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                        <i data-feather="star" class="w-5 h-5 text-secondary"></i>
+                    </div>
+                    <p class="testimonial-text">"The attention to detail was incredible. They treated my home like their own. Will definitely use their services again."</p>
+                    <div class="testimonial-author">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                            <i data-feather="home" class="text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">John P.</h4>
+                            <p class="text-sm text-gray-500">Jinja Residential Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-primary/90 text-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold mb-6">Let's Beautify Your Space Today</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto text-accentgray">Ready to transform your home or office? Get in touch for a free, no-obligation quote.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+256708192360" class="bg-secondary hover:bg-yellow-600 text-charcoal font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-2xl shadow-lg flex items-center justify-center gap-2 group w-full sm:w-auto">
+                    <i data-feather="phone" class="group-hover:rotate-12 transition-transform"></i>
+                    Call: +256 708 192360
+                </a>
+                <a href="https://wa.me/256708192360" target="_blank" class="bg-transparent border-2 border-white hover:bg-white/20 text-white font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-2 group w-full sm:w-auto">
+                    <i data-feather="message-circle" class="group-hover:rotate-12 transition-transform"></i>
+                    WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold mb-6">Get Your Free Quote</h2>
+                    <p class="text-xl text-gray-600">Contact us today to discuss your painting project</p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-8">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                    <i data-feather="phone" class="text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Phone</h4>
+                                    <p class="text-gray-600"><a href="tel:+256708192360">+256 708 192360</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center">
+                                    <i data-feather="map-pin" class="text-secondary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Location</h4>
+                                    <p class="text-gray-600">Serving all of Uganda</p>
+                                    <p class="text-gray-600">Kampala • Entebbe • Jinja • Nationwide</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                    <i data-feather="clock" class="text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Business Hours</h4>
+                                    <p class="text-gray-600">Monday - Saturday: 8:00 AM - 6:00 PM</p>
+                                    <p class="text-gray-600">Sunday: By Appointment</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-12">
+                            <h4 class="text-xl font-bold mb-4">Why Choose Us</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-2">
+                                    <i data-feather="check" class="text-secondary w-5 h-5"></i>
+                                    <span>Free Consultation & Quote</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i data-feather="check" class="text-secondary w-5 h-5"></i>
+                                    <span>Insured & Licensed Professionals</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i data-feather="check" class="text-secondary w-5 h-5"></i>
+                                    <span>Quality Materials Guaranteed</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i data-feather="check" class="text-secondary w-5 h-5"></i>
+                                    <span>Timely Project Completion</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-cream p-8 rounded-2xl shadow-lg">
+                        <h3 class="text-2xl font-bold mb-6">Send Us a Message</h3>
+                        <form id="contactForm" class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium mb-2">Your Name</label>
+                                    <input type="text" id="name" required class="contact-input" placeholder="John Smith">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium mb-2">Phone Number</label>
+                                    <input type="tel" id="phone" required class="contact-input" placeholder="+256 XXX XXX XXX">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-medium mb-2">Email Address</label>
+                                <input type="email" id="email" required class="contact-input" placeholder="john@example.com">
+                            </div>
+                            
+                            <div>
+                                <label for="service" class="block text-sm font-medium mb-2">Service Needed</label>
+                                <select id="service" class="contact-input">
+                                    <option value="">Select a service</option>
+                                    <option value="interior">Interior Painting</option>
+                                    <option value="exterior">Exterior Painting</option>
+                                    <option value="commercial">Commercial Painting</option>
+                                    <option value="consultation">Consultation</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-sm font-medium mb-2">Project Details</label>
+                                <textarea id="message" rows="4" class="contact-input" placeholder="Tell us about your painting project..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">
+                                <i data-feather="send" class="w-5 h-5 mr-2"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        /* Footer styles inlined to ensure footer displays correctly */
+        .inlined-footer * { margin:0; padding:0; box-sizing:border-box; }
+        .inlined-footer footer { background: linear-gradient(to right, #2D3748, #1A202C); color: #CBD5E0; padding: 4rem 0 2rem; margin-top: auto; }
+        .inlined-footer .footer-container { max-width: 1280px; margin: 0 auto; padding: 0 1rem; }
+        .inlined-footer .footer-content { display: grid; grid-template-columns: repeat(1, 1fr); gap: 3rem; margin-bottom: 3rem; }
+        @media (min-width: 768px) { .inlined-footer .footer-content { grid-template-columns: repeat(3, 1fr); } }
+        .inlined-footer .footer-section h3 { color: white; font-size: 1.25rem; font-weight: 700; margin-bottom: 1.5rem; position: relative; padding-bottom: 0.75rem; }
+        .inlined-footer .footer-section h3::after { content: ''; position: absolute; bottom: 0; left: 0; width: 50px; height: 3px; background: linear-gradient(to right, #D4AF37, #2C5282); border-radius: 2px; }
+        .inlined-footer .footer-logo { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; text-decoration: none; }
+        .inlined-footer .footer-logo-icon { width: 48px; height: 48px; background: linear-gradient(135deg, #D4AF37, #2C5282); border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+        .inlined-footer .footer-logo-text { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; background: linear-gradient(to right, #D4AF37, #2C5282); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .inlined-footer .footer-description { line-height: 1.6; margin-bottom: 2rem; color: #A0AEC0; }
+        .inlined-footer .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+        .inlined-footer .footer-links a { color: #CBD5E0; text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: all 0.3s ease; padding: 0.5rem 0; }
+        .inlined-footer .footer-links a:hover { color: #D4AF37; transform: translateX(5px); }
+        .inlined-footer .social-links { display: flex; gap: 1rem; margin-top: 1.5rem; }
+        .inlined-footer .social-link { width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%; display:flex; align-items:center; justify-content:center; color:#CBD5E0; text-decoration:none; transition: all 0.3s ease; }
+        .inlined-footer .social-link:hover { background: linear-gradient(135deg, #D4AF37, #2C5282); color: white; transform: translateY(-3px); }
+        .inlined-footer .contact-info { display:flex; flex-direction:column; gap:1rem; }
+        .inlined-footer .contact-item { display:flex; align-items:center; gap:1rem; }
+        .inlined-footer .contact-icon { width:40px; height:40px; background: rgba(212,175,55,0.1); border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+        .inlined-footer .footer-bottom { border-top:1px solid rgba(255,255,255,0.1); padding-top:2rem; display:flex; flex-direction:column; align-items:center; gap:1rem; text-align:center; }
+        @media (min-width:640px) { .inlined-footer .footer-bottom { flex-direction:row; justify-content:space-between; text-align:left; } }
+        .inlined-footer .copyright { color:#A0AEC0; font-size:0.875rem; }
+        .inlined-footer .footer-bottom-links { display:flex; gap:1.5rem; }
+        .inlined-footer .footer-bottom-links a { color:#CBD5E0; text-decoration:none; font-size:0.875rem; }
+        .inlined-footer .footer-bottom-links a:hover { color:#D4AF37; }
+        .inlined-footer .whatsapp-float { position: fixed; bottom:2rem; right:2rem; width:60px; height:60px; background: linear-gradient(135deg,#25D366,#128C7E); border-radius:50%; display:flex; align-items:center; justify-content:center; color:white; text-decoration:none; box-shadow:0 4px 20px rgba(37,211,102,0.3); z-index:1000; animation: float 3s ease-in-out infinite; }
+        .inlined-footer .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.4); }
+        @keyframes float { 0%,100% { transform: translateY(0);} 50% { transform: translateY(-10px);} }
+    </style>
+
+    <div class="inlined-footer">
+        <footer>
+            <div class="footer-container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <a href="index.html" class="footer-logo">
+                            <div class="footer-logo-icon"><i data-feather="home"></i></div>
+                            <span class="footer-logo-text">Hollywood Interior UG</span>
+                        </a>
+                        <p class="footer-description">Uganda's premier painting specialists, transforming homes and commercial spaces with professional, elegant finishes. Serving clients across Uganda with excellence and attention to detail.</p>
+                        <div class="social-links">
+                            <a href="https://facebook.com/hollywoodinteriorug" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><i data-feather="facebook"></i></a>
+                            <a href="https://instagram.com/hollywoodinteriorug" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><i data-feather="instagram"></i></a>
+                            <a href="https://twitter.com/hollywoodinteriorug" target="_blank" rel="noopener" class="social-link" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                            <a href="https://linkedin.com/company/hollywoodinteriorug" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i data-feather="chevron-right"></i> Home</a></li>
+                            <li><a href="index.html#about"><i data-feather="chevron-right"></i> About Us</a></li>
+                            <li><a href="index.html#services"><i data-feather="chevron-right"></i> Services</a></li>
+                            <li><a href="index.html#gallery"><i data-feather="chevron-right"></i> Gallery</a></li>
+                            <li><a href="index.html#contact"><i data-feather="chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Contact Info</h3>
+                        <div class="contact-info">
+                            <div class="contact-item"><div class="contact-icon"><i data-feather="phone"></i></div><div><p style="color:white;font-weight:600;">Phone</p><p style="color:#CBD5E0;"><a href="tel:+256708192360" style="color:#CBD5E0;text-decoration:none;">+256 708 192360</a></p></div></div>
+                            <div class="contact-item"><div class="contact-icon"><i data-feather="mail"></i></div><div><p style="color:white;font-weight:600;">Email</p><p style="color:#CBD5E0;"><a href="mailto:hollywoodinteriroug@gmail.com" style="color:#CBD5E0;text-decoration:none;">hollywoodinteriroug@gmail.com</a></p></div></div>
+                            <div class="contact-item"><div class="contact-icon"><i data-feather="map-pin"></i></div><div><p style="color:white;font-weight:600;">Location</p><p style="color:#CBD5E0;">Bulenga Kampala</p></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="copyright">© 2026 Hollywood Interior UG. All rights reserved. Developed by Turnels.</p>
+                    <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Sitemap</a></div>
+                </div>
+            </div>
+            <a href="https://wa.me/256708192360" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp"><i data-feather="message-circle"></i></a>
+        </footer>
+    </div>
+    <script>
+        // ensure feather icons render for inlined footer
+        setTimeout(() => { if (typeof feather !== 'undefined') feather.replace(); }, 100);
+    </script>
+    <script src="footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        
+        // Form submission handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const submitBtn = this.querySelector('.submit-btn');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i data-feather="loader" class="w-5 h-5 mr-2 animate-spin"></i>Sending...';
+            feather.replace();
+            
+            // Simulate API call
+            setTimeout(() => {
+                submitBtn.innerHTML = '<i data-feather="check" class="w-5 h-5 mr-2"></i>Message Sent!';
+                feather.replace();
+                this.reset();
+                
+                setTimeout(() => {
+                    submitBtn.innerHTML = originalText;
+                    feather.replace();
+                }, 3000);
+            }, 1500);
+        });
+    </script>
+    <script>
+        // Deterministically assign <img> sources from local images/ folder and set performance attrs
+        (function(){
+            const images = [
+                "background hero.jpg",
+                "download (29).jpg",
+                "download (30).jpg",
+                "download (31).jpg",
+                "download (32).jpg",
+                "download (33).jpg",
+                "download (34).jpg",
+                "download (35).jpg",
+                "download (38).jpg",
+                "download (39).jpg",
+                "living room 😁.jpg"
+            ];
+            document.addEventListener('DOMContentLoaded', function(){
+                const imgs = Array.from(document.querySelectorAll('img'));
+                imgs.forEach(function(img, idx){
+                    const file = images[idx % images.length];
+                    img.setAttribute('src', encodeURIComponent(file));
+                    // set lazy loading for non-hero images
+                    if (!img.classList.contains('hero-img')) {
+                        img.setAttribute('loading', 'lazy');
+                    }
+                    img.setAttribute('decoding', 'async');
+                    img.classList.add('animate-in');
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
